@@ -109,3 +109,36 @@
     font-feature-settings: "calt" 0;
   }
 }
+
+/*
+ * Round the open list of the language selector.
+ * Browsers that support "appearance: base-select" let CSS style the list.
+ * Other browsers keep their native list.
+ */
+@supports (appearance: base-select) {
+  .language-select,
+  .language-select::picker(select) {
+    appearance: base-select;
+  }
+
+  .language-select::picker-icon {
+    display: none;
+  }
+
+  .language-select::picker(select) {
+    @apply rounded-2xl border-0 bg-background p-1.5 shadow-lg;
+  }
+
+  .language-select option {
+    @apply cursor-pointer rounded-full px-4 py-2;
+  }
+
+  .language-select option:hover,
+  .language-select option:checked {
+    @apply bg-secondary;
+  }
+
+  .language-select option::checkmark {
+    display: none;
+  }
+}

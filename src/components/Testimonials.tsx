@@ -27,7 +27,7 @@ export function Testimonials() {
             <article
               key={id}
               aria-labelledby={`testimonial-${id}`}
-              className="flex flex-col overflow-hidden rounded-lg border bg-card"
+              className="flex flex-col overflow-hidden rounded-lg bg-secondary"
             >
               <PhotobookPhoto photo={photo} className="aspect-[357/240] w-full object-cover" />
               <div className="flex flex-1 flex-col gap-4 p-5 md:p-6">

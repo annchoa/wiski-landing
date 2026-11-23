@@ -25,7 +25,7 @@ export function PhotoCarousel({ photos }: { photos: Photo[] }) {
   }
 
   return (
-    <div className="group/carousel relative bg-muted">
+    <div className="group/carousel relative bg-secondary">
       <div
         ref={track}
         onScroll={updateActiveIndex}

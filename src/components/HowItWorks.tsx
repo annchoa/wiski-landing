@@ -9,7 +9,7 @@ export function HowItWorks() {
     <section
       id="how-it-works"
       aria-labelledby="how-it-works-title"
-      className="scroll-mt-20 bg-muted px-6 py-16 md:py-24"
+      className="scroll-mt-20 bg-secondary px-6 py-16 md:py-24"
     >
       <div className="mx-auto flex max-w-[1120px] flex-col gap-10 md:gap-14">
         <div className="flex flex-col items-center gap-3 text-center">

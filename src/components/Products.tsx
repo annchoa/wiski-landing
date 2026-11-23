@@ -36,7 +36,7 @@ export function Products() {
             <article
               key={id}
               aria-labelledby={`product-${id}`}
-              className="flex flex-col overflow-hidden rounded-lg border bg-card"
+              className="flex flex-col overflow-hidden rounded-lg bg-card"
             >
               {id === "ruta" ? (
                 <PhotoCarousel photos={RUTA_CAROUSEL_PHOTOS} />

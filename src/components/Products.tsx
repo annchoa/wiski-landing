@@ -45,7 +45,7 @@ export function Products() {
                 <div aria-hidden className="aspect-[548/376] bg-primary" />
               )}
               <div className="flex flex-col items-start gap-3 p-5 md:p-6">
-                <span className="rounded-full bg-secondary px-3 py-1 text-sm font-semibold text-secondary-foreground">
+                <span className="rounded-full bg-primary px-3 py-1 text-sm font-semibold text-primary-foreground">
                   {t(`products.${id}.badge`)}
                 </span>
                 <h3

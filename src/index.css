@@ -28,7 +28,7 @@
   --brand-secondary: #eee5de;
 
   --primary: var(--brand-primary);
-  --primary-foreground: var(--gray-50);
+  --primary-foreground: var(--brand-secondary);
   --secondary: var(--brand-secondary);
   --secondary-foreground: var(--gray-900);
 

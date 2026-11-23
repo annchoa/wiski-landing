@@ -1,6 +1,7 @@
 import { ListIcon, ShoppingCartSimpleIcon, XIcon } from "@phosphor-icons/react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import logo from "@/assets/logo-primary.png";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { PHOTOBOOK_EDITOR_URL } from "@/config";
 import { findActiveSection } from "@/lib/active-section";
@@ -56,6 +57,11 @@ export function Header() {
       >
         <MenuIcon aria-hidden className="size-7" />
       </button>
+      <img
+        src={logo}
+        alt={t("hero.logoAlt")}
+        className="col-start-2 hidden h-8 justify-self-center group-data-[scrolled=true]/header:block md:col-start-1 md:h-10 md:justify-self-start"
+      />
       <nav
         id="main-nav"
         className={cn(
@@ -77,8 +83,12 @@ export function Header() {
           </a>
         ))}
       </nav>
-      <div className="col-start-3 flex items-center justify-end gap-6">
-        <a href={PHOTOBOOK_EDITOR_URL} aria-label={t("header.cart")}>
+      <div className="col-start-3 flex items-center justify-end gap-2">
+        <a
+          href={PHOTOBOOK_EDITOR_URL}
+          aria-label={t("header.cart")}
+          className="p-2 rounded-full transition-all duration-200 hover:bg-secondary/60 motion-safe:hover:-translate-y-0.5"
+        >
           <ShoppingCartSimpleIcon aria-hidden className="size-6" />
         </a>
         <LanguageSwitcher />

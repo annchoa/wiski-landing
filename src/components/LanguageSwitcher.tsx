@@ -12,7 +12,7 @@ export function LanguageSwitcher() {
         aria-label={t("header.language")}
         value={i18n.resolvedLanguage}
         onChange={(event) => i18n.changeLanguage(event.target.value)}
-        className="cursor-pointer appearance-none bg-transparent py-1 pr-5 text-base font-medium"
+        className="cursor-pointer appearance-none bg-transparent py-2 pr-9 pl-4 text-base font-medium rounded-full outline-none transition-all duration-200 hover:bg-secondary/60 motion-safe:hover:-translate-y-0.5"
       >
         {LANGUAGES.map((language) => (
           <option key={language} value={language}>
@@ -20,7 +20,7 @@ export function LanguageSwitcher() {
           </option>
         ))}
       </select>
-      <CaretDownIcon aria-hidden className="pointer-events-none absolute right-0 size-4" />
+      <CaretDownIcon aria-hidden className="pointer-events-none absolute right-4 size-4" />
     </div>
   );
 }

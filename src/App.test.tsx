@@ -195,7 +195,7 @@ describe("products", () => {
     expect(ruta.getByText("Tapa dura · 21x30 cm")).toBeInTheDocument();
     expect(ruta.getByRole("link", { name: "Empecemos" })).toHaveAttribute(
       "href",
-      "https://annchoa.github.io/wiski-app",
+      "https://annchoa.github.io/wiski-app/worksheet/",
     );
     expect(ruta.getAllByRole("img").map((photo) => photo.getAttribute("alt"))).toEqual([
       "Páginas abiertas del álbum de Miami",
@@ -215,7 +215,7 @@ describe("products", () => {
     expect(momento.getByText("Formato cuadrado · 20x20 cm")).toBeInTheDocument();
     expect(momento.getByRole("link", { name: "Empecemos" })).toHaveAttribute(
       "href",
-      "https://annchoa.github.io/wiski-app",
+      "https://annchoa.github.io/wiski-app/worksheet/",
     );
   });
 });

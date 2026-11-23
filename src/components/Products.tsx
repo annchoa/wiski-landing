@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { PhotoCarousel } from "@/components/PhotoCarousel";
 import { Button } from "@/components/ui/button";
-import { PHOTOBOOK_EDITOR_URL } from "@/config";
+import { WORKSHEET_URL } from "@/config";
 import { RUTA_PHOTOS } from "@/content/photobooks";
 
 // TODO: confirm the formats (sizes) of both product lines.
@@ -63,7 +63,7 @@ export function Products() {
                   size="lg"
                   className="mt-1 h-[54px] w-full px-8 text-lg font-semibold md:w-auto"
                 >
-                  <a href={PHOTOBOOK_EDITOR_URL}>{t("products.cta")}</a>
+                  <a href={WORKSHEET_URL}>{t("products.cta")}</a>
                 </Button>
               </div>
             </article>

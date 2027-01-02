@@ -85,12 +85,60 @@
       "order": {
         "question": "How do I place my order?",
         "answer": "Choose your photobook, upload your photos and personalize it in the editor. Confirm the payment and we print it and bring it to your door."
+      },
+      "device": {
+        "question": "Can I make my photobook on my phone?",
+        "answer": "You upload your photos from your phone, and you design the pages and the cover on a computer. The editor shows you a QR code: scan it and your photos arrive in full quality, without going through WhatsApp."
+      },
+      "personalize": {
+        "question": "What can I personalize?",
+        "answer": "You choose the photos, their order and how they sit on each page. On the cover you change the title, the date, the colors, the typeface and the illustrations. We print it exactly as you confirm it."
+      },
+      "sizes": {
+        "question": "Which sizes are available?",
+        "answer": "Wiski Ruta is a square photobook of 20x20 cm, with a hard cover and 20 pages. Wiski Momento is a portrait photobook of 20x28 cm, with a soft cover and 25 pages."
+      },
+      "quality": {
+        "question": "In what quality are my photos printed?",
+        "answer": "We prepare your photos to print at up to 300 pixels per inch. The result depends on the photo you upload: if it has fewer than 150 at the size you chose, the editor warns you because it can come out blurry. Upload the originals, in JPEG or PNG of up to 25 MB. The colors on paper can be slightly different from those on your screen."
+      },
+      "payment": {
+        "question": "How do I pay?",
+        "answer": "By bank transfer or with DeUna. Then you upload the proof of payment on the page of your order, or send it to us by WhatsApp. Before you confirm, you see the total, with IVA and shipping included."
+      },
+      "delivery": {
+        "question": "How long does delivery take?",
+        "answer": "Between 1 and 15 calendar days after we confirm your payment. Servientrega brings it to the address you wrote, so check it well."
+      },
+      "changes": {
+        "question": "Can I change or cancel my order?",
+        "answer": "Before you pay, you can cancel it at no cost. A paid order can no longer be canceled, because the photobook is made only for you. If you find a mistake and it is not printing yet, write to us as soon as possible: we can open it so that you correct it without paying again."
+      },
+      "defect": {
+        "question": "What happens if my photobook arrives with a defect?",
+        "answer": "Write to us with your order number and some photos of the problem. We repair it or print it again at no cost, shipping included. If that is not possible, we refund what you paid. We solve it in 30 days at most."
+      },
+      "returns": {
+        "question": "Can I return it if I change my mind?",
+        "answer": "Not once it is printed: each photobook has your photos and your texts, and nobody else can use it. If it arrives with a defect, we do take care of it."
+      },
+      "photoStorage": {
+        "question": "How long do you keep my photos?",
+        "answer": "At least 90 days after the delivery, in case we need to print your photobook again. If your order is canceled, at least 30 days. If you do not place an order, we delete them one month after your last change. Always keep your originals."
+      },
+      "privacy": {
+        "question": "Who can see my photos?",
+        "answer": "Your photos are yours: we use them only to make your photobook, and we do not publish them without asking you. Your photobook has its own link, and anyone who has it can see it and change it until you confirm the order. Share it only with people you trust."
       }
     }
   },
   "finalCta": {
     "headline": "Your photos are ready. Print them.",
     "cta": "Print your photobook"
+  },
+  "legal": {
+    "home": "Go to the Wiski Photobook home page",
+    "draft": "Draft: some details of Wiski Photobook are still missing."
   },
   "footer": {
     "tagline": "Printed photobooks for all of Ecuador",

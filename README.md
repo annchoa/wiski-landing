@@ -49,7 +49,11 @@ Fonts: Bricolage Grotesque for headings, Inter Tight for all other text.
 
 ## Text and languages
 
-All text is in `src/i18n/locales/`. A component never contains copy. Spanish is the default. To add a language, add a locale file and register it in `src/i18n/`.
+All text is in `src/i18n/locales/`, except the legal texts. A component never contains copy. Spanish is the default. To add a language, add a locale file and register it in `src/i18n/`.
+
+## Legal pages
+
+`terms.html` and `privacy.html` are separate pages. Their texts are in `src/content/legal/`. The terms are a copy of the terms of `wiski-app`, which is the source. The texts in brackets are data that is still missing: see `wiski-data.ts`.
 
 ## Photos
 

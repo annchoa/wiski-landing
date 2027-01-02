@@ -1,8 +1,19 @@
-// Only questions that have an answer are listed. The answer of each one is in the locale files.
+// The text of each question and its answer is in the locale files.
 //
-// TODO: add these questions when the real answers are known:
-//   - How long does delivery take?
-//   - How much can the customer personalize?
-//   - Which sizes are available?
-// Write the Spanish text in the locale files.
-export const FAQ_ITEMS = ["order"] as const;
+// The answers repeat facts of wiski-app: the terms and conditions
+// (`app/src/lib/terms/es.ts`), the products and the days that the photos are kept.
+// When one of them changes there, change the answer here.
+export const FAQ_ITEMS = [
+  "order",
+  "device",
+  "personalize",
+  "sizes",
+  "quality",
+  "payment",
+  "delivery",
+  "changes",
+  "defect",
+  "returns",
+  "photoStorage",
+  "privacy",
+] as const;

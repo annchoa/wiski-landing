@@ -2,10 +2,9 @@ import { useTranslation } from "react-i18next";
 import logo from "@/assets/logo-secondary.png";
 import { CONTACT_EMAIL } from "@/config";
 
-// TODO: point these links to the real legal pages.
 const LEGAL_LINKS = [
-  { key: "terms", href: "#" },
-  { key: "privacy", href: "#" },
+  { key: "terms", href: "./terms.html" },
+  { key: "privacy", href: "./privacy.html" },
 ] as const;
 
 export function Footer() {

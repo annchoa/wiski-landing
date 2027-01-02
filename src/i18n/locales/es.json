@@ -85,12 +85,60 @@
       "order": {
         "question": "¿Cómo hago mi pedido?",
         "answer": "Elige tu álbum, sube tus fotos y personalízalo en el editor. Confirma el pago y nosotros lo imprimimos y te lo llevamos hasta tu puerta."
+      },
+      "device": {
+        "question": "¿Puedo hacer mi álbum desde el celular?",
+        "answer": "Desde el celular subes tus fotos; las páginas y la portada las diseñas en el computador. El editor te muestra un código QR: lo escaneas y tus fotos llegan con toda su calidad, sin pasar por WhatsApp."
+      },
+      "personalize": {
+        "question": "¿Qué puedo personalizar?",
+        "answer": "Eliges las fotos, su orden y cómo se acomodan en cada página. En la portada cambias el título, la fecha, los colores, la tipografía y las ilustraciones. Lo imprimimos tal como lo confirmas."
+      },
+      "sizes": {
+        "question": "¿Qué tamaños hay?",
+        "answer": "Wiski Ruta es un álbum cuadrado de 20x20 cm, con tapa dura y 20 páginas. Wiski Momento es un álbum vertical de 20x28 cm, con tapa blanda y 25 páginas."
+      },
+      "quality": {
+        "question": "¿Con qué calidad se imprimen mis fotos?",
+        "answer": "Preparamos tus fotos para imprimirlas a un máximo de 300 píxeles por pulgada. El resultado depende de la foto que subas: si tiene menos de 150 en el tamaño que elegiste, el editor te avisa porque puede salir borrosa. Sube los originales, en JPEG o PNG de hasta 25 MB. Los colores del papel pueden variar un poco respecto a los de tu pantalla."
+      },
+      "payment": {
+        "question": "¿Cómo pago?",
+        "answer": "Por transferencia bancaria o con DeUna. Después subes el comprobante en la página de tu pedido o nos lo envías por WhatsApp. Antes de confirmar ves el total, con IVA y envío incluidos."
+      },
+      "delivery": {
+        "question": "¿Cuánto tarda en llegar?",
+        "answer": "Entre 1 y 15 días calendario desde que confirmamos tu pago. Servientrega lo lleva hasta la dirección que escribiste, así que revísala bien."
+      },
+      "changes": {
+        "question": "¿Puedo cambiar o cancelar mi pedido?",
+        "answer": "Antes de pagar, puedes cancelarlo sin costo. Un pedido pagado ya no se cancela, porque el álbum se fabrica solo para ti. Si encuentras un error y aún no está en impresión, escríbenos cuanto antes: podemos abrirlo para que lo corrijas sin pagar de nuevo."
+      },
+      "defect": {
+        "question": "¿Qué pasa si mi álbum llega con una falla?",
+        "answer": "Escríbenos con tu número de pedido y unas fotos del problema. Lo reparamos o lo volvemos a imprimir sin costo, envío incluido. Si no es posible, te devolvemos lo que pagaste. Lo resolvemos en 30 días como máximo."
+      },
+      "returns": {
+        "question": "¿Puedo devolverlo si cambio de opinión?",
+        "answer": "Cuando ya está impreso, no: cada álbum lleva tus fotos y tus textos, y nadie más puede usarlo. Si llega con una falla, sí respondemos."
+      },
+      "photoStorage": {
+        "question": "¿Cuánto tiempo guardan mis fotos?",
+        "answer": "Al menos 90 días después de la entrega, por si hay que volver a imprimir tu álbum. Si se cancela tu pedido, al menos 30 días. Si no haces un pedido, las borramos un mes después de tu último cambio. Conserva siempre tus originales."
+      },
+      "privacy": {
+        "question": "¿Quién puede ver mis fotos?",
+        "answer": "Tus fotos son tuyas: las usamos solo para hacer tu álbum y no las publicamos sin pedirte permiso. Tu álbum tiene un enlace propio, y quien lo tenga puede verlo y cambiarlo mientras no confirmes el pedido. Compártelo solo con personas de confianza."
       }
     }
   },
   "finalCta": {
     "headline": "Tus fotos ya están listas. Imprímelas.",
     "cta": "Imprime tu álbum"
+  },
+  "legal": {
+    "home": "Ir al inicio de Wiski Photobook",
+    "draft": "Borrador: faltan datos de Wiski Photobook por completar."
   },
   "footer": {
     "tagline": "Álbumes impresos para todo el Ecuador",

@@ -288,6 +288,36 @@ describe("faq", () => {
     expect(question).toHaveAttribute("aria-expanded", "false");
     expect(screen.queryByText(answer)).not.toBeInTheDocument();
   });
+
+  it("lists the questions in the order of the purchase", () => {
+    render(<App />);
+
+    const section = within(screen.getByRole("region", { name: "Preguntas frecuentes" }));
+
+    expect(section.getAllByRole("button").map((question) => question.textContent)).toEqual([
+      "¿Cómo hago mi pedido?",
+      "¿Puedo hacer mi álbum desde el celular?",
+      "¿Qué puedo personalizar?",
+      "¿Qué tamaños hay?",
+      "¿Con qué calidad se imprimen mis fotos?",
+      "¿Cómo pago?",
+      "¿Cuánto tarda en llegar?",
+      "¿Puedo cambiar o cancelar mi pedido?",
+      "¿Qué pasa si mi álbum llega con una falla?",
+      "¿Puedo devolverlo si cambio de opinión?",
+      "¿Cuánto tiempo guardan mis fotos?",
+      "¿Quién puede ver mis fotos?",
+    ]);
+  });
+
+  it("says how long the photos are kept", async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole("button", { name: "¿Cuánto tiempo guardan mis fotos?" }));
+
+    expect(screen.getByText(/Al menos 90 días después de la entrega/)).toBeInTheDocument();
+  });
 });
 
 describe("final call to action", () => {
@@ -313,15 +343,15 @@ describe("footer", () => {
     expect(footer.getByText("Álbumes impresos para todo el Ecuador")).toBeInTheDocument();
     expect(footer.getByRole("link", { name: "Términos y condiciones" })).toHaveAttribute(
       "href",
-      "#",
+      "./terms.html",
     );
     expect(footer.getByRole("link", { name: "Política de privacidad" })).toHaveAttribute(
       "href",
-      "#",
+      "./privacy.html",
     );
-    expect(footer.getByRole("link", { name: "hola@wiski.ec" })).toHaveAttribute(
+    expect(footer.getByRole("link", { name: "wiskiphotobook@gmail.com" })).toHaveAttribute(
       "href",
-      "mailto:hola@wiski.ec",
+      "mailto:wiskiphotobook@gmail.com",
     );
     expect(footer.getByText("© 2026 Wiski Photobook")).toBeInTheDocument();
   });

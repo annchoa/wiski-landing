@@ -7,6 +7,12 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   // Relative asset paths: the build works at a domain root and at a GitHub Pages subpath.
   base: "./",
+  build: {
+    rolldownOptions: {
+      // One HTML file for each page.
+      input: ["index.html", "terms.html", "privacy.html"],
+    },
+  },
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),

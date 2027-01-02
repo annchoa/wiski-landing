@@ -160,7 +160,7 @@ describe("showcase", () => {
 
     expect(photos).toHaveLength(12);
     expect(
-      within(showcase()).getByRole("img", { name: "Portada del álbum de Nueva York" }),
+      within(showcase()).getByRole("img", { name: "Portada del álbum «Galápagos»" }),
     ).toBeInTheDocument();
   });
 
@@ -183,7 +183,7 @@ describe("products", () => {
     return within(screen.getByRole("article", { name }));
   }
 
-  it("presents Wiski Ruta with the photos of its Miami photobook", () => {
+  it("presents Wiski Ruta with the photos of its Chimborazo photobook", () => {
     render(<App />);
 
     expect(screen.getByRole("heading", { level: 2, name: "Elige tu álbum" })).toBeInTheDocument();
@@ -192,19 +192,19 @@ describe("products", () => {
     expect(
       ruta.getByText("De la maleta al librero: tus viajes impresos en un álbum de tapa dura."),
     ).toBeInTheDocument();
-    expect(ruta.getByText("Tapa dura · 21x30 cm")).toBeInTheDocument();
+    expect(ruta.getByText("Formato cuadrado · 20x20 cm")).toBeInTheDocument();
     expect(ruta.getByRole("link", { name: "Empecemos" })).toHaveAttribute(
       "href",
       "https://app.wiskiphotobook.com/worksheet/",
     );
     expect(ruta.getAllByRole("img").map((photo) => photo.getAttribute("alt"))).toEqual([
-      "Páginas abiertas del álbum de Miami",
-      "Portada del álbum de Miami",
-      "Contraportada del álbum de Miami",
+      "Portada y contraportada del álbum «Chimborazo»",
+      "Portada del álbum «Chimborazo»",
+      "Contraportada del álbum «Chimborazo»",
     ]);
   });
 
-  it("presents Wiski Momento", () => {
+  it("presents Wiski Momento with the photos of its Mamá photobook", () => {
     render(<App />);
 
     const momento = product("Wiski Momento");
@@ -212,11 +212,16 @@ describe("products", () => {
     expect(
       momento.getByText("Una fecha que importa, en un regalo que no se queda en el celular."),
     ).toBeInTheDocument();
-    expect(momento.getByText("Formato cuadrado · 20x20 cm")).toBeInTheDocument();
+    expect(momento.getByText("Formato vertical · 20x28 cm")).toBeInTheDocument();
     expect(momento.getByRole("link", { name: "Empecemos" })).toHaveAttribute(
       "href",
       "https://app.wiskiphotobook.com/worksheet/",
     );
+    expect(momento.getAllByRole("img").map((photo) => photo.getAttribute("alt"))).toEqual([
+      "Portada y contraportada del álbum «Mamá»",
+      "Portada del álbum «Mamá»",
+      "Contraportada del álbum «Mamá»",
+    ]);
   });
 });
 
@@ -238,20 +243,20 @@ describe("testimonials", () => {
     [
       "Camila R.",
       "Quito",
-      "Armé el álbum de nuestro viaje a Perú y ahora vive en la sala.",
-      "Páginas abiertas del álbum de Perú",
+      "Armé el álbum de nuestro viaje a Galápagos y ahora vive en la sala.",
+      "Portada y contraportada del álbum «Galápagos»",
     ],
     [
       "Andrés M.",
       "Cuenca",
-      "Roma entera en un solo libro. Lo hojeo cada vez que quiero volver.",
-      "Páginas abiertas del álbum de Roma, vista 1",
+      "La Amazonía entera en un solo libro. Lo hojeo cada vez que quiero volver.",
+      "Portada y contraportada del álbum «Amazonía»",
     ],
     [
       "Daniela V.",
       "Guayaquil",
-      "Armarlo en el editor me tomó menos de diez minutos. Las fotos de Orlando quedaron mejor de lo que esperaba.",
-      "Páginas abiertas del álbum de Orlando",
+      "Armarlo en el editor me tomó menos de diez minutos. Las fotos del Chimborazo quedaron mejor de lo que esperaba.",
+      "Portada y contraportada del álbum «Chimborazo»",
     ],
   ])("shows the testimonial of %s with its photo and rating", (name, city, quote, photo) => {
     render(<App />);

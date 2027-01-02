@@ -53,7 +53,7 @@ All text is in `src/i18n/locales/`. A component never contains copy. Spanish is 
 
 ## Photos
 
-Photobook photos are in `src/assets/photobooks/`. A name has the form `<place>-<part>`, for example `miami-open`. The parts are `front`, `back` and `open`.
+Photobook photos are in `src/assets/photobooks/enero 2027/`. A name has the form `<photobook>-<part>`, for example `galapagos-front`. The parts are `front`, `back` and `front-back`.
 
 ## Brand and content
 

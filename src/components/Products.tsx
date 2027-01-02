@@ -2,15 +2,12 @@ import { useTranslation } from "react-i18next";
 import { PhotoCarousel } from "@/components/PhotoCarousel";
 import { Button } from "@/components/ui/button";
 import { WORKSHEET_URL } from "@/config";
-import { RUTA_PHOTOS } from "@/content/photobooks";
+import { MOMENTO_PHOTOS, RUTA_PHOTOS } from "@/content/photobooks";
 
-// TODO: confirm the formats (sizes) of both product lines.
 const PRODUCT_LINES = [
-  { id: "ruta", name: "Wiski Ruta" },
-  { id: "momento", name: "Wiski Momento" },
+  { id: "ruta", name: "Wiski Ruta", photos: RUTA_PHOTOS },
+  { id: "momento", name: "Wiski Momento", photos: MOMENTO_PHOTOS },
 ] as const;
-
-const RUTA_CAROUSEL_PHOTOS = [RUTA_PHOTOS.open, RUTA_PHOTOS.front, RUTA_PHOTOS.back];
 
 export function Products() {
   const { t } = useTranslation();
@@ -32,18 +29,13 @@ export function Products() {
           <p className="text-base text-muted-foreground md:text-lg">{t("products.subtitle")}</p>
         </div>
         <div className="grid gap-6 md:grid-cols-2">
-          {PRODUCT_LINES.map(({ id, name }) => (
+          {PRODUCT_LINES.map(({ id, name, photos }) => (
             <article
               key={id}
               aria-labelledby={`product-${id}`}
               className="flex flex-col overflow-hidden rounded-lg bg-card"
             >
-              {id === "ruta" ? (
-                <PhotoCarousel photos={RUTA_CAROUSEL_PHOTOS} />
-              ) : (
-                // TODO: replace this box with the photos of Wiski Momento.
-                <div aria-hidden className="aspect-[548/376] bg-primary" />
-              )}
+              <PhotoCarousel photos={photos} />
               <div className="flex flex-col items-start gap-3 p-5 md:p-6">
                 <span className="rounded-full bg-primary px-3 py-1 text-sm font-semibold text-primary-foreground">
                   {t(`products.${id}.badge`)}

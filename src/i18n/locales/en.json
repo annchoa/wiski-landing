@@ -22,18 +22,10 @@
     "pause": "Pause",
     "resume": "Resume"
   },
-  "places": {
-    "miami": "Miami",
-    "newYork": "New York",
-    "orlando": "Orlando",
-    "peru": "Peru",
-    "rome": "Rome"
-  },
   "photos": {
-    "front": "Front cover of the {{place}} photobook",
-    "back": "Back cover of the {{place}} photobook",
-    "open": "Open pages of the {{place}} photobook",
-    "openView": "Open pages of the {{place}} photobook, view {{view}}"
+    "front": "Front cover of the “{{title}}” photobook",
+    "back": "Back cover of the “{{title}}” photobook",
+    "frontBack": "Front and back covers of the “{{title}}” photobook"
   },
   "products": {
     "title": "Choose your photobook",
@@ -44,12 +36,12 @@
     "ruta": {
       "badge": "Best seller",
       "description": "From the suitcase to the shelf: your trips printed in a hardcover photobook.",
-      "format": "Hardcover · 21x30 cm"
+      "format": "Square format · 20x20 cm"
     },
     "momento": {
       "badge": "A gift to give",
       "description": "A date that matters, in a gift that does not stay on the phone.",
-      "format": "Square format · 20x20 cm"
+      "format": "Portrait format · 20x28 cm"
     }
   },
   "howItWorks": {
@@ -82,9 +74,9 @@
     "title": "What people who already printed say",
     "rating": "{{rating}} out of 5 stars",
     "items": {
-      "camila": "I made the photobook of our trip to Peru and now it lives in the living room.",
-      "andres": "All of Rome in one book. I flip through it every time I want to go back.",
-      "daniela": "Making it in the editor took me less than ten minutes. The Orlando photos came out better than I expected."
+      "camila": "I made the photobook of our trip to Galápagos and now it lives in the living room.",
+      "andres": "All of the Amazon in one book. I flip through it every time I want to go back.",
+      "daniela": "Making it in the editor took me less than ten minutes. The Chimborazo photos came out better than I expected."
     }
   },
   "faq": {

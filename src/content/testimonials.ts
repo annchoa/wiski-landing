@@ -11,7 +11,7 @@ export interface Testimonial {
 // ones (name, city, text in the locale files, photo of the photobook) before
 // the page goes public.
 export const TESTIMONIALS: Testimonial[] = [
-  { id: "camila", name: "Camila R.", city: "Quito", photo: PHOTOS.peruOpen },
-  { id: "andres", name: "Andrés M.", city: "Cuenca", photo: PHOTOS.romeOpen1 },
-  { id: "daniela", name: "Daniela V.", city: "Guayaquil", photo: PHOTOS.orlandoOpen },
+  { id: "camila", name: "Camila R.", city: "Quito", photo: PHOTOS.galapagosFrontBack },
+  { id: "andres", name: "Andrés M.", city: "Cuenca", photo: PHOTOS.amazoniaFrontBack },
+  { id: "daniela", name: "Daniela V.", city: "Guayaquil", photo: PHOTOS.chimborazoFrontBack },
 ];

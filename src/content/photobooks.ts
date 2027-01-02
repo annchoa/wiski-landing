@@ -1,67 +1,145 @@
-import miamiBack from "@/assets/photobooks/miami-back.webp";
-import miamiFront from "@/assets/photobooks/miami-front.webp";
-import miamiOpen from "@/assets/photobooks/miami-open.webp";
-import newYorkBack from "@/assets/photobooks/new-york-back.webp";
-import newYorkFront from "@/assets/photobooks/new-york-front.webp";
-import newYorkOpen from "@/assets/photobooks/new-york-open.webp";
-import orlandoBack from "@/assets/photobooks/orlando-back.webp";
-import orlandoFront from "@/assets/photobooks/orlando-front.webp";
-import orlandoOpen from "@/assets/photobooks/orlando-open.webp";
-import peruBack from "@/assets/photobooks/peru-back.webp";
-import peruFront from "@/assets/photobooks/peru-front.webp";
-import peruOpen from "@/assets/photobooks/peru-open.webp";
-import romeBack from "@/assets/photobooks/rome-back.webp";
-import romeOpen1 from "@/assets/photobooks/rome-open-1.webp";
-import romeOpen2 from "@/assets/photobooks/rome-open-2.webp";
+import amazoniaFront from "@/assets/photobooks/enero 2027/amazonia-front.webp";
+import amazoniaFrontBack from "@/assets/photobooks/enero 2027/amazonia-front-back.webp";
+import chimborazo20x20Back from "@/assets/photobooks/enero 2027/chimborazo-20x20-back.webp";
+import chimborazo20x20Front from "@/assets/photobooks/enero 2027/chimborazo-20x20-front.webp";
+import chimborazo20x20FrontBack from "@/assets/photobooks/enero 2027/chimborazo-20x20-front-back.webp";
+import chimborazoFront from "@/assets/photobooks/enero 2027/chimborazo-front.webp";
+import chimborazoFrontBack from "@/assets/photobooks/enero 2027/chimborazo-front-back.webp";
+import christmasBrilloPropioFront from "@/assets/photobooks/enero 2027/christmas-brillo-propio-front.webp";
+import christmasLosDeSiempreFront from "@/assets/photobooks/enero 2027/christmas-los-de-siempre-front.webp";
+import christmasRecuerdosFront from "@/assets/photobooks/enero 2027/christmas-recuerdos-front.webp";
+import christmasSinFiltroFront from "@/assets/photobooks/enero 2027/christmas-sin-filtro-front.webp";
+import friendshipDayFront from "@/assets/photobooks/enero 2027/friendship-day-front.webp";
+import galapagosFront from "@/assets/photobooks/enero 2027/galapagos-front.webp";
+import galapagosFrontBack from "@/assets/photobooks/enero 2027/galapagos-front-back.webp";
+import mothersDayBack from "@/assets/photobooks/enero 2027/mothers-day-back.webp";
+import mothersDayFront from "@/assets/photobooks/enero 2027/mothers-day-front.webp";
+import mothersDayFrontBack from "@/assets/photobooks/enero 2027/mothers-day-front-back.webp";
 
-export type Place = "miami" | "newYork" | "orlando" | "peru" | "rome";
-export type Part = "front" | "back" | "open";
+export type Part = "front" | "back" | "frontBack";
 
 export interface PhotobookPhoto {
   id: string;
   src: string;
-  place: Place;
+  /** The title printed on the front cover. It is not translated. */
+  title: string;
   part: Part;
-  /** Set when a photobook has more than one photo of the same part. */
-  view?: number;
 }
 
 export const PHOTOS = {
-  miamiFront: { id: "miami-front", src: miamiFront, place: "miami", part: "front" },
-  miamiBack: { id: "miami-back", src: miamiBack, place: "miami", part: "back" },
-  miamiOpen: { id: "miami-open", src: miamiOpen, place: "miami", part: "open" },
-  newYorkFront: { id: "new-york-front", src: newYorkFront, place: "newYork", part: "front" },
-  newYorkBack: { id: "new-york-back", src: newYorkBack, place: "newYork", part: "back" },
-  newYorkOpen: { id: "new-york-open", src: newYorkOpen, place: "newYork", part: "open" },
-  orlandoFront: { id: "orlando-front", src: orlandoFront, place: "orlando", part: "front" },
-  orlandoBack: { id: "orlando-back", src: orlandoBack, place: "orlando", part: "back" },
-  orlandoOpen: { id: "orlando-open", src: orlandoOpen, place: "orlando", part: "open" },
-  peruFront: { id: "peru-front", src: peruFront, place: "peru", part: "front" },
-  peruBack: { id: "peru-back", src: peruBack, place: "peru", part: "back" },
-  peruOpen: { id: "peru-open", src: peruOpen, place: "peru", part: "open" },
-  romeBack: { id: "rome-back", src: romeBack, place: "rome", part: "back" },
-  romeOpen1: { id: "rome-open-1", src: romeOpen1, place: "rome", part: "open", view: 1 },
-  romeOpen2: { id: "rome-open-2", src: romeOpen2, place: "rome", part: "open", view: 2 },
+  chimborazo20x20Front: {
+    id: "chimborazo-20x20-front",
+    src: chimborazo20x20Front,
+    title: "Chimborazo",
+    part: "front",
+  },
+  chimborazo20x20Back: {
+    id: "chimborazo-20x20-back",
+    src: chimborazo20x20Back,
+    title: "Chimborazo",
+    part: "back",
+  },
+  chimborazo20x20FrontBack: {
+    id: "chimborazo-20x20-front-back",
+    src: chimborazo20x20FrontBack,
+    title: "Chimborazo",
+    part: "frontBack",
+  },
+  chimborazoFront: {
+    id: "chimborazo-front",
+    src: chimborazoFront,
+    title: "Chimborazo",
+    part: "front",
+  },
+  chimborazoFrontBack: {
+    id: "chimborazo-front-back",
+    src: chimborazoFrontBack,
+    title: "Chimborazo",
+    part: "frontBack",
+  },
+  galapagosFront: { id: "galapagos-front", src: galapagosFront, title: "Galápagos", part: "front" },
+  galapagosFrontBack: {
+    id: "galapagos-front-back",
+    src: galapagosFrontBack,
+    title: "Galápagos",
+    part: "frontBack",
+  },
+  amazoniaFront: { id: "amazonia-front", src: amazoniaFront, title: "Amazonía", part: "front" },
+  amazoniaFrontBack: {
+    id: "amazonia-front-back",
+    src: amazoniaFrontBack,
+    title: "Amazonía",
+    part: "frontBack",
+  },
+  mothersDayFront: { id: "mothers-day-front", src: mothersDayFront, title: "Mamá", part: "front" },
+  friendshipDayFront: {
+    id: "friendship-day-front",
+    src: friendshipDayFront,
+    title: "Amigas",
+    part: "front",
+  },
+  mothersDayBack: {
+    id: "mothers-day-back",
+    src: mothersDayBack,
+    title: "Mamá",
+    part: "back",
+  },
+  mothersDayFrontBack: {
+    id: "mothers-day-front-back",
+    src: mothersDayFrontBack,
+    title: "Mamá",
+    part: "frontBack",
+  },
+  christmasRecuerdosFront: {
+    id: "christmas-recuerdos-front",
+    src: christmasRecuerdosFront,
+    title: "Recuerdos",
+    part: "front",
+  },
+  christmasLosDeSiempreFront: {
+    id: "christmas-los-de-siempre-front",
+    src: christmasLosDeSiempreFront,
+    title: "Los de siempre",
+    part: "front",
+  },
+  christmasBrilloPropioFront: {
+    id: "christmas-brillo-propio-front",
+    src: christmasBrilloPropioFront,
+    title: "Brillo propio",
+    part: "front",
+  },
+  christmasSinFiltroFront: {
+    id: "christmas-sin-filtro-front",
+    src: christmasSinFiltroFront,
+    title: "Sin filtro",
+    part: "front",
+  },
 } satisfies Record<string, PhotobookPhoto>;
 
-// Every photobook except Miami. The Miami photobook belongs to Wiski Ruta.
+// The 20x20 Chimborazo photobook is not here. It belongs to Wiski Ruta.
 export const SHOWCASE_PHOTOS: PhotobookPhoto[] = [
-  PHOTOS.newYorkFront,
-  PHOTOS.orlandoOpen,
-  PHOTOS.peruBack,
-  PHOTOS.romeOpen1,
-  PHOTOS.newYorkOpen,
-  PHOTOS.peruFront,
-  PHOTOS.orlandoBack,
-  PHOTOS.romeBack,
-  PHOTOS.newYorkBack,
-  PHOTOS.orlandoFront,
-  PHOTOS.peruOpen,
-  PHOTOS.romeOpen2,
+  PHOTOS.galapagosFront,
+  PHOTOS.mothersDayFront,
+  PHOTOS.chimborazoFrontBack,
+  PHOTOS.christmasRecuerdosFront,
+  PHOTOS.amazoniaFront,
+  PHOTOS.friendshipDayFront,
+  PHOTOS.galapagosFrontBack,
+  PHOTOS.christmasLosDeSiempreFront,
+  PHOTOS.chimborazoFront,
+  PHOTOS.christmasBrilloPropioFront,
+  PHOTOS.amazoniaFrontBack,
+  PHOTOS.christmasSinFiltroFront,
 ];
 
-export const RUTA_PHOTOS = {
-  open: PHOTOS.miamiOpen,
-  front: PHOTOS.miamiFront,
-  back: PHOTOS.miamiBack,
-};
+export const RUTA_PHOTOS: PhotobookPhoto[] = [
+  PHOTOS.chimborazo20x20FrontBack,
+  PHOTOS.chimborazo20x20Front,
+  PHOTOS.chimborazo20x20Back,
+];
+
+export const MOMENTO_PHOTOS: PhotobookPhoto[] = [
+  PHOTOS.mothersDayFrontBack,
+  PHOTOS.mothersDayFront,
+  PHOTOS.mothersDayBack,
+];
